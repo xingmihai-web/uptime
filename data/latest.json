@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-13T08:05:35.509880+00:00",
+  "timestamp": "2026-12-13T23:43:24.120438+00:00",
   "url": "https://www.xmhai.cn",
   "success": true,
-  "dns_ms": 453.41,
-  "tcp_ms": 202.07,
+  "dns_ms": 163.55,
+  "tcp_ms": 144.84,
   "tls_ms": null,
-  "ttfb_ms": 940.98,
-  "total_ms": 941.56,
+  "ttfb_ms": 595.58,
+  "total_ms": 596.03,
   "status_code": 200,
   "content_length": 151238,
   "error": null
