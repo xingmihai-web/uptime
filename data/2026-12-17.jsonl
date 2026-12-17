@@ -1,1 +1,2 @@
 {"timestamp": "2026-12-17T02:47:52.388730+00:00", "url": "https://www.xmhai.cn", "success": true, "dns_ms": 418.09, "tcp_ms": 200.78, "tls_ms": null, "ttfb_ms": 739.08, "total_ms": 739.69, "status_code": 200, "content_length": 151238, "error": null}
+{"timestamp": "2026-12-17T05:24:52.876872+00:00", "url": "https://www.xmhai.cn", "success": true, "dns_ms": 277.99, "tcp_ms": 196.07, "tls_ms": null, "ttfb_ms": 679.9, "total_ms": 680.4, "status_code": 200, "content_length": 152105, "error": null}
